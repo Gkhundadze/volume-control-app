@@ -1,4 +1,5 @@
-const API_URL = "https://hunt-oxygen-magnificent-loving.trycloudflare.com"; // შენი Cloudflare Tunnel მისამართი
+const API_URL = "https://cab-murder-copper-sees.trycloudflare.com"; // შენი Cloudflare Tunnel მისამართი
+
 const AUTH_HEADER = "Bearer MY_SECRET_PASSWORD";
 
 async function callAPI(endpoint) {
